@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.44/503fd0b002dbb237fa4656cf4b8021666a8aebac/lombok-1.18.44.jar" />
+        </processorPath>
+        <module name="keepsake-services.native-test" />
+        <module name="keepsake-services.keepsake-commons.native-test" />
+        <module name="keepsake-services.keepsake-pdf-converter.integrationTest" />
+        <module name="keepsake-services.integrationTest" />
+        <module name="keepsake-services.test" />
+        <module name="keepsake-services.quarkus-test-generated-sources" />
+        <module name="keepsake-services.keepsake-pdf-editor.native-test" />
+        <module name="keepsake-services.keepsake-pdf-converter.native-test" />
+        <module name="keepsake-services.keepsake-commons.integrationTest" />
+        <module name="keepsake-services.keepsake-commons.test" />
+        <module name="keepsake-services.keepsake-pdf-converter.quarkus-test-generated-sources" />
+        <module name="keepsake-services.keepsake-pdf-editor.test" />
+        <module name="keepsake-services.main" />
+        <module name="keepsake-services.keepsake-pdf-editor.main" />
+        <module name="keepsake-services.keepsake-commons.main" />
+        <module name="keepsake-services.keepsake-pdf-editor.quarkus-test-generated-sources" />
+        <module name="keepsake-services.keepsake-pdf-editor.integrationTest" />
+        <module name="keepsake-services.keepsake-pdf-editor.quarkus-generated-sources" />
+        <module name="keepsake-services.quarkus-generated-sources" />
+        <module name="keepsake-services.keepsake-pdf-converter.quarkus-generated-sources" />
+        <module name="keepsake-services.keepsake-commons.quarkus-generated-sources" />
+        <module name="keepsake-services.keepsake-pdf-converter.test" />
+        <module name="keepsake-services.keepsake-pdf-converter.main" />
+        <module name="keepsake-services.keepsake-commons.quarkus-test-generated-sources" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="25" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_STRING" value="-Xlint:-processing" />
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="keepsake-services.keepsake-commons" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-commons.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-commons.main" options="-Xlint:-processing -parameters -parameters" />
+      <module name="keepsake-services.keepsake-commons.native-test" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-commons.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-commons.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-commons.test" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter.main" options="-Xlint:-processing -parameters -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter.native-test" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-converter.test" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor.integrationTest" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor.main" options="-Xlint:-processing -parameters -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor.native-test" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor.quarkus-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor.quarkus-test-generated-sources" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.keepsake-pdf-editor.test" options="-Xlint:-processing -parameters" />
+      <module name="keepsake-services.main" options="-Xlint:-processing -parameters" />
+    </option>
+  </component>
+</project>

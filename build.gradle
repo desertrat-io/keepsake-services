@@ -1,0 +1,87 @@
+buildscript {
+    repositories {
+        mavenCentral()
+    }
+}
+
+
+plugins {
+    id 'java'
+    id "io.quarkus" version "3.30.5"
+    id "io.freefair.lombok" version "9.5.0"
+}
+
+repositories {
+    mavenCentral()
+}
+
+
+subprojects {
+    apply plugin: 'java'
+    apply plugin: 'io.quarkus'
+    apply plugin: 'io.freefair.lombok'
+
+    repositories {
+        mavenCentral()
+        mavenLocal()
+        maven {
+            url "https://dl.cloudsmith.io/public/desertrat-io/keepsake/maven/"
+        }
+    }
+    dependencies {
+        implementation enforcedPlatform("${quarkusPlatformGroupId}:${quarkusPlatformArtifactId}:${quarkusPlatformVersion}")
+        implementation enforcedPlatform("${quarkusPlatformGroupId}:quarkus-amazon-services-bom:${quarkusPlatformVersion}")
+        implementation 'io.quarkus:quarkus-mongodb-client'
+        implementation 'io.quarkus:quarkus-mongodb-panache'
+        implementation 'io.quarkus:quarkus-grpc'
+        implementation 'io.quarkus:quarkus-redis-client'
+        implementation 'io.quarkiverse.amazonservices:quarkus-amazon-s3'
+        implementation 'io.quarkiverse.amazonservices:quarkus-amazon-s3-transfer-manager'
+        implementation 'io.quarkiverse.pdfbox:quarkus-pdfbox:1.2.0'
+        implementation 'io.quarkus:quarkus-arc'
+        implementation 'org.apache.pdfbox:pdfbox-tools:3.0.8'
+        implementation 'nz.peter.pdfredaction:pdf-redaction:1.0.8'
+        implementation 'com.eventstore:db-client-java:5.4.1'
+        implementation "${keepsakeGroupId}:${keepsakeProtoArtifactId}:${keepsakeProtoVersion}"
+        implementation 'org.jboss.logmanager:log4j2-jboss-logmanager'
+        implementation 'com.itextpdf:itextpdf:5.5.13.7'
+        implementation 'com.itextpdf:cleanup:5.0.8'
+        testImplementation 'io.quarkus:quarkus-junit5'
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.compilerArgs << '-parameters'
+    }
+}
+
+
+group "${keepsakeGroupId}"
+version "${keepsakePdfConverterVersion}"
+
+allprojects {
+    plugins.withId('java') {
+        java {
+            toolchain {
+                languageVersion = JavaLanguageVersion.of(25)
+                nativeImageCapable = true
+            }
+        }
+
+        tasks.withType(JavaCompile).configureEach {
+            options.release = 25
+        }
+    }
+}
+
+test {
+    systemProperty "java.util.logging.manager", "org.jboss.logmanager.LogManager"
+}
+compileJava {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-parameters'
+}
+
+compileTestJava {
+    options.encoding = 'UTF-8'
+}
