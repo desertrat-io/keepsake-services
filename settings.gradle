@@ -1,0 +1,2 @@
+rootProject.name = 'keepsake-services'
+include('keepsake-commons', 'keepsake-pdf-converter', 'keepsake-pdf-editor')
